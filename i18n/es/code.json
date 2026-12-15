@@ -4474,6 +4474,26 @@
     "message": "Tras el primer intento fallido, el siguiente intento se realizará tras 1 minuto, luego 2, 3, 5 hasta 24 minutos.",
     "description": "Translation for webhooks.responseStatus.retryDescription"
   },
+  "webhooks.ipWhitelist.title": {
+    "message": "IPs de origen de los webhooks",
+    "description": "Translation for webhooks.ipWhitelist.title"
+  },
+  "webhooks.ipWhitelist.intro": {
+    "message": "Si su servidor tiene restricciones de acceso por IP, deberá añadir a la whitelist las siguientes direcciones, desde las cuales PayPay envía las notificaciones:",
+    "description": "Translation for webhooks.ipWhitelist.intro"
+  },
+  "webhooks.ipWhitelist.environment": {
+    "message": "Entorno",
+    "description": "Translation for webhooks.ipWhitelist.environment"
+  },
+  "webhooks.ipWhitelist.quality": {
+    "message": "Calidad",
+    "description": "Translation for webhooks.ipWhitelist.quality"
+  },
+  "webhooks.ipWhitelist.production": {
+    "message": "Producción",
+    "description": "Translation for webhooks.ipWhitelist.production"
+  },
   "webhooks.list.title": {
     "message": "Listar eventos suscritos",
     "description": "Translation for webhooks.list.title"
