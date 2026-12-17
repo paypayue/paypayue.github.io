@@ -5014,38 +5014,6 @@
     "message": "Click on 'Settings' and fill in the fields with PayPay data, which can be obtained from 'Configure' > 'Integrations' > 'Integration Platforms' > 'Add' (WooCommerce Extension), and finally select 'Save'.",
     "description": "Translation for integrations.woocommerce.config.step3"
   },
-  "integrations.woocommerce.config.testEnv": {
-    "message": "You can use the test environment to try the integration before starting the production environment. To do this, use the following access data:",
-    "description": "Translation for integrations.woocommerce.config.testEnv"
-  },
-  "integrations.woocommerce.config.table.nif": {
-    "message": "TIN",
-    "description": "Translation for integrations.woocommerce.config.table.nif"
-  },
-  "integrations.woocommerce.config.table.platformCode": {
-    "message": "Platform Code:",
-    "description": "Translation for integrations.woocommerce.config.table.platformCode"
-  },
-  "integrations.woocommerce.config.table.encryptionKey": {
-    "message": "Encryption Key:",
-    "description": "Translation for integrations.woocommerce.config.table.encryptionKey"
-  },
-  "integrations.woocommerce.config.checkPayments": {
-    "message": "Go to",
-    "description": "Translation for integrations.woocommerce.config.checkPayments"
-  },
-  "integrations.woocommerce.config.checkPayments2": {
-    "message": "and check the payment status:",
-    "description": "Translation for integrations.woocommerce.config.checkPayments2"
-  },
-  "integrations.woocommerce.config.table.user": {
-    "message": "User:",
-    "description": "Translation for integrations.woocommerce.config.table.user"
-  },
-  "integrations.woocommerce.config.table.password": {
-    "message": "Password:",
-    "description": "Translation for integrations.woocommerce.config.table.password"
-  },
   "integrations.woocommerce.config.pendingPayments": {
     "message": "After configuration, you can check if there are any pending payments.",
     "description": "Translation for integrations.woocommerce.config.pendingPayments"

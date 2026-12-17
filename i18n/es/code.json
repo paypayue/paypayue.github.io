@@ -5014,38 +5014,6 @@
     "message": "Haga clic en la opción 'Ajustes' y rellene los campos con los datos de PayPay, que puede obtener en 'Configurar' > 'Integraciones' > 'Plataformas de integración' > 'Añadir' (Extensión WooCommerce), y al final, seleccione la opción 'Guardar'.",
     "description": "Translation for integrations.woocommerce.config.step3"
   },
-  "integrations.woocommerce.config.testEnv": {
-    "message": "Puede utilizar el entorno de prueba para probar la integración antes de iniciar el entorno de producción. Para ello, debe utilizar los siguientes datos de acceso:",
-    "description": "Translation for integrations.woocommerce.config.testEnv"
-  },
-  "integrations.woocommerce.config.table.nif": {
-    "message": "NIF",
-    "description": "Translation for integrations.woocommerce.config.table.nif"
-  },
-  "integrations.woocommerce.config.table.platformCode": {
-    "message": "Código de Plataforma:",
-    "description": "Translation for integrations.woocommerce.config.table.platformCode"
-  },
-  "integrations.woocommerce.config.table.encryptionKey": {
-    "message": "Clave de cifrado:",
-    "description": "Translation for integrations.woocommerce.config.table.encryptionKey"
-  },
-  "integrations.woocommerce.config.checkPayments": {
-    "message": "Acceda a",
-    "description": "Translation for integrations.woocommerce.config.checkPayments"
-  },
-  "integrations.woocommerce.config.checkPayments2": {
-    "message": "y consulte el estado de los pagos:",
-    "description": "Translation for integrations.woocommerce.config.checkPayments2"
-  },
-  "integrations.woocommerce.config.table.user": {
-    "message": "Usuario:",
-    "description": "Translation for integrations.woocommerce.config.table.user"
-  },
-  "integrations.woocommerce.config.table.password": {
-    "message": "Contraseña:",
-    "description": "Translation for integrations.woocommerce.config.table.password"
-  },
   "integrations.woocommerce.config.pendingPayments": {
     "message": "Después de la configuración, es posible verificar si hay pagos pendientes.",
     "description": "Translation for integrations.woocommerce.config.pendingPayments"
