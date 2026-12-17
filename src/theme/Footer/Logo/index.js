@@ -2,19 +2,17 @@ import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
-import ThemedImage from '@theme/ThemedImage';
+import {useColorMode} from '@docusaurus/theme-common';
 import styles from './styles.module.css';
 function LogoImage({logo}) {
   const {withBaseUrl} = useBaseUrlUtils();
-  const sources = {
-    light: withBaseUrl(logo.src),
-    dark: withBaseUrl(logo.srcDark ?? logo.src),
-  };
+  const {colorMode} = useColorMode();
+  const src = colorMode === 'dark' ? logo.srcDark ?? logo.src : logo.src;
   return (
-    <ThemedImage
+    <img
       className={clsx('footer__logo', logo.className)}
       alt={logo.alt}
-      sources={sources}
+      src={withBaseUrl(src)}
       width={logo.width}
       height={logo.height}
       style={logo.style}

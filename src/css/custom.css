@@ -391,7 +391,12 @@ html[data-theme="dark"] .searchbar--on-dark .navbar__search-input{
 .footer {
   border-top-width: 1px;
   border-top-style: solid;
-  padding: var(--ifm-footer-padding-vertical) var(--ifm-navbar-padding-horizontal);
+  padding: 40px var(--ifm-navbar-padding-horizontal);
+}
+
+.footer > .container {
+  max-width: 1280px;
+  padding: 0;
 }
 
 html[data-theme="light"] .footer{
@@ -410,20 +415,37 @@ html [data-theme="dark"] .footer{
   height: 32px;
 }
 
+/* "-white" files are for the light theme (dark icon), "-black" for the dark theme (light icon) */
 html[data-theme="light"] .footer-social--lk {
-  background-image: url(/img/footer-social-lk-black.svg);
-}
-
-html[data-theme="light"] .footer-social--yt {
-  background-image: url(/img/footer-social-yt-black.svg);
-}
-
-html[data-theme="dark"] .footer-social--lk {
   background-image: url(/img/footer-social-lk-white.svg);
 }
 
-html[data-theme="dark"] .footer-social--yt {
+html[data-theme="light"] .footer-social--yt {
   background-image: url(/img/footer-social-yt-white.svg);
+}
+
+html[data-theme="light"] .footer-social--fb {
+  background-image: url(/img/footer-social-fb-white.svg);
+}
+
+html[data-theme="light"] .footer-social--ig {
+  background-image: url(/img/footer-social-ig-white.svg);
+}
+
+html[data-theme="dark"] .footer-social--lk {
+  background-image: url(/img/footer-social-lk-black.svg);
+}
+
+html[data-theme="dark"] .footer-social--yt {
+  background-image: url(/img/footer-social-yt-black.svg);
+}
+
+html[data-theme="dark"] .footer-social--fb {
+  background-image: url(/img/footer-social-fb-black.svg);
+}
+
+html[data-theme="dark"] .footer-social--ig {
+  background-image: url(/img/footer-social-ig-black.svg);
 }
 
 .footer__bottom {
@@ -451,6 +473,89 @@ html[data-theme="dark"] .footer__copyright {
   color: #E2E2E2;
 }
 
+.footer__top {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  text-align: left;
+  padding-bottom: 24px;
+}
+
+.footer__top-logo {
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.footer__top-logo .footer__logo {
+  width: 56px;
+  height: 56px;
+  max-width: none;
+  margin: 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.footer__bottom-row {
+  align-items: center;
+  margin: 0;
+  border-top: 1px solid;
+  padding-top: 24px;
+}
+
+.footer__bottom-row > .col {
+  padding: 0;
+}
+
+@media screen and (min-width: 997px) {
+  .footer__bottom-row > .col--10 {
+    flex: 1 1 0;
+    max-width: none;
+  }
+
+  .footer__bottom-row > .col--2 {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: none;
+  }
+
+  .footer__links {
+    white-space: nowrap;
+  }
+}
+
+html[data-theme="light"] .footer__bottom-row {
+  border-top-color: #dadada;
+}
+
+html[data-theme="dark"] .footer__bottom-row {
+  border-top-color: #444950;
+}
+
+.footer__legal {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.footer__legal strong {
+  font-weight: 600;
+}
+
+html[data-theme="light"] .footer__legal {
+  color: #1D1D1D;
+}
+
+html[data-theme="dark"] .footer__legal {
+  color: #E2E2E2;
+}
+
+@media screen and (max-width: 996px) {
+  .footer__top {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
 .footer__link-copyright {
   color: inherit;
   text-decoration: underline;
@@ -463,15 +568,24 @@ html[data-theme="dark"] .footer__copyright {
 }
 
 .footer__links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
   margin-bottom: 0;
   height: 32px;
-  text-align: right;
+  padding-right: 24px;
 }
 
 @media screen and (max-width: 996px) {
   .footer__bottom,
   .footer__links {
     text-align: center;
+  }
+
+  .footer__links {
+    justify-content: center;
+    padding-right: 0;
   }
 
   .footer__link-separator {
@@ -482,10 +596,7 @@ html[data-theme="dark"] .footer__copyright {
 .footer__link-item--logos {
   width: fit-content;
   display: inline-block!important;
-}
-
-.footer__link-item--logos:last-child {
-  margin-left: 10px;
+  line-height: 0;
 }
 
 .iconLanguage_node_modules-\@docusaurus-theme-classic-lib-theme-NavbarItem-LocaleDropdownNavbarItem-styles-module,

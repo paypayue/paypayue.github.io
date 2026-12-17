@@ -181,7 +181,28 @@ const config = {
         ],
       },
       footer: {
+        logo: {
+          alt: 'PayPay',
+          src: 'img/footer-logo-paypay-white.svg',
+          srcDark: 'img/footer-logo-paypay-black.svg',
+          width: 56,
+          height: 56,
+        },
         links: [
+          {
+            html: `
+                <a href="https://www.facebook.com/paypay.pt" target="_blank">
+                  <div title="Facebook" class="footer-social footer-social--fb"></div>
+                </a>
+              `,
+          },
+          {
+            html: `
+                <a href="https://www.instagram.com/paypay.ue/" target="_blank">
+                  <div title="Instagram" class="footer-social footer-social--ig"></div>
+                </a>
+              `,
+          },
           {
             html: `
                 <a href="https://www.linkedin.com/company/paypay" target="_blank">

@@ -4,6 +4,7 @@ import FooterLinks from '@theme/Footer/Links';
 import FooterLogo from '@theme/Footer/Logo';
 import FooterCopyright from '@theme/Footer/Copyright';
 import FooterLayout from '@theme/Footer/Layout';
+import FooterLegal from '@theme/Footer/Legal';
 function Footer() {
   const {footer} = useThemeConfig();
   if (!footer) {
@@ -13,6 +14,7 @@ function Footer() {
   return (
     <FooterLayout
       style={style}
+      legal={<FooterLegal />}
       links={links && links.length > 0 && <FooterLinks links={links} />}
       logo={logo && <FooterLogo logo={logo} />}
       copyright={copyright && <FooterCopyright copyright={copyright} />}

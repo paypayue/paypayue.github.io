@@ -7082,6 +7082,14 @@
     "message": "Compliments, suggestions, and complaints",
     "description": "Translation for copyright.elogios"
   },
+  "copyright.legalName": {
+    "message": "Payment Institution, Unipessoal, Lda",
+    "description": "Translation for copyright.legalName"
+  },
+  "copyright.legalRegistration": {
+    "message": "Registered with the Bank of Portugal under no. 8710",
+    "description": "Translation for copyright.legalRegistration"
+  },
   "integrations.woocommerce.features.paymentMethods": {
     "message": "Available payment methods:",
     "description": "Translation for integrations.woocommerce.features.paymentMethods"
